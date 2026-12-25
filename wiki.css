@@ -64,3 +64,5 @@ table,tbody,tr,td,tbody th{display:block;width:auto}thead{display:none}tbody tr{
 .perg h3{font:700 21px/1.25 Barlow,"Arial Narrow",sans-serif;margin:18px 0 4px}.perg p{margin:0}
 .passos{padding-left:26px}.passos li{margin:8px 0}
 .galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;clear:both;margin:0 0 18px}.galeria figure{margin:0}.galeria img{image-rendering:pixelated}
+
+.conq li:not(.r-oculta){grid-template-columns:64px 1fr auto;grid-template-rows:auto 1fr;gap:0 14px;align-items:start}.ci{grid-row:1/3;width:64px;height:64px;background:url(img/icones-conquistas.png) 0 0/768px auto;image-rendering:pixelated}.conq li:not(.r-oculta) p{grid-column:2/-1}
